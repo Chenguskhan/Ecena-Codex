@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Ecena Codex
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -8,7 +8,8 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: chenguskhan.github.io/Ecena-Codex
+  publishAssets: "referenced"
   ignorePatterns:
     - private
     - templates
@@ -102,7 +103,7 @@ plugins:
       theme: Tokyo Night
       mode: both
   - source: "@quartz-community/explicit-publish"
-    enabled: false
+    enabled: true
   - source: "@quartz-community/alias-redirects"
     enabled: true
   - source: "@quartz-community/short-permalinks"
